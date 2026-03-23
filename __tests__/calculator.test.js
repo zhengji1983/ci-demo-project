@@ -3,7 +3,7 @@ const { add, subtract, multiply, divide, power } = require('../src/calculator');
 describe('Calculator', () => {
   describe('add', () => {
     test('should add two positive numbers', () => {
-      expect(add(2, 4)).toBe(5);
+      expect(add(2, 3)).toBe(5);
     });
 
     test('should add negative numbers', () => {
